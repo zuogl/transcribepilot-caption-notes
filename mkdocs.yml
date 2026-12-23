@@ -1,0 +1,5 @@
+site_name: "M4A/MP3 Transcription & SRT/VTT Caption Notes"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
